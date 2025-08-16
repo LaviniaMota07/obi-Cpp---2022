@@ -1,0 +1,28 @@
+# Ignorar executáveis compilados (Windows)
+*.exe
+
+# Ignorar objetos compilados
+*.o
+*.obj
+
+# Ignorar diretórios de build
+build/
+out/
+output/
+
+# Ignorar configurações do VSCode
+.vscode/
+
+# Ignorar arquivos de depuração
+*.pdb
+*.ilk
+*.idb
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
+*.swp
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
